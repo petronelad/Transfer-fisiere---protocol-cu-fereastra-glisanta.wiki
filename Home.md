@@ -1,1 +1,6 @@
-Welcome to the Transfer fisiere - protocol cu fereastra glisanta wiki!
+Aplicatie pentru transfer de fisiere - implementare printr-un protocol cu fereastra glisanta
+
+
+Proiect realizat de:
+- Nechifor Andreea
+- Dumbravă Petronela
